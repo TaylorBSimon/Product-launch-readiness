@@ -1,0 +1,6 @@
+task,owner,due_date,status
+Complete checkout regression testing,QA,2026-12-04,blocked
+Confirm support escalation path,Support,2026-12-05,in progress
+Approve customer announcement,,2026-12-08,not started
+Publish release notes,Product,2026-12-03,done
+Complete launch-day staffing plan,Operations,2026-12-06,in progress
